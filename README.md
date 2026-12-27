@@ -6,7 +6,7 @@
    
 [![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-green?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org)  
 [![Algorithms](https://img.shields.io/badge/Algorithms-6-purple?style=flat-square)](#-algorithms-benchmarked)
 [![Datasets](https://img.shields.io/badge/Datasets-2-teal?style=flat-square)](#-datasets)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)](LICENSE)              
